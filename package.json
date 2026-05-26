@@ -1,0 +1,151 @@
+{
+  "name": "@swiss-ui/svelte",
+  "version": "0.1.0",
+  "description": "Svelte components for Swiss UI design system",
+  "license": "AGPL-3.0-only",
+  "author": "AnmiTaliDev <anmitalidev@nuros.org>",
+  "type": "module",
+  "svelte": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "svelte": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./styled": {
+      "types": "./dist/styled/index.d.ts",
+      "svelte": "./dist/styled/index.js",
+      "default": "./dist/styled/index.js"
+    },
+    "./actions": {
+      "types": "./dist/actions/index.d.ts",
+      "default": "./dist/actions/index.js"
+    },
+    "./SwissBox": {
+      "types": "./dist/primitives/SwissBox/index.d.ts",
+      "svelte": "./dist/primitives/SwissBox/index.js",
+      "default": "./dist/primitives/SwissBox/index.js"
+    },
+    "./SwissContainer": {
+      "types": "./dist/layout/SwissContainer/index.d.ts",
+      "svelte": "./dist/layout/SwissContainer/index.js",
+      "default": "./dist/layout/SwissContainer/index.js"
+    },
+    "./SwissStack": {
+      "types": "./dist/layout/SwissStack/index.d.ts",
+      "svelte": "./dist/layout/SwissStack/index.js",
+      "default": "./dist/layout/SwissStack/index.js"
+    },
+    "./SwissGrid": {
+      "types": "./dist/layout/SwissGrid/index.d.ts",
+      "svelte": "./dist/layout/SwissGrid/index.js",
+      "default": "./dist/layout/SwissGrid/index.js"
+    },
+    "./SwissHeading": {
+      "types": "./dist/typography/SwissHeading/index.d.ts",
+      "svelte": "./dist/typography/SwissHeading/index.js",
+      "default": "./dist/typography/SwissHeading/index.js"
+    },
+    "./SwissText": {
+      "types": "./dist/typography/SwissText/index.d.ts",
+      "svelte": "./dist/typography/SwissText/index.js",
+      "default": "./dist/typography/SwissText/index.js"
+    },
+    "./SwissButton": {
+      "types": "./dist/controls/SwissButton/index.d.ts",
+      "svelte": "./dist/controls/SwissButton/index.js",
+      "default": "./dist/controls/SwissButton/index.js"
+    },
+    "./SwissInput": {
+      "types": "./dist/controls/SwissInput/index.d.ts",
+      "svelte": "./dist/controls/SwissInput/index.js",
+      "default": "./dist/controls/SwissInput/index.js"
+    },
+    "./SwissTextarea": {
+      "types": "./dist/controls/SwissTextarea/index.d.ts",
+      "svelte": "./dist/controls/SwissTextarea/index.js",
+      "default": "./dist/controls/SwissTextarea/index.js"
+    },
+    "./SwissSelect": {
+      "types": "./dist/controls/SwissSelect/index.d.ts",
+      "svelte": "./dist/controls/SwissSelect/index.js",
+      "default": "./dist/controls/SwissSelect/index.js"
+    },
+    "./SwissCheckbox": {
+      "types": "./dist/controls/SwissCheckbox/index.d.ts",
+      "svelte": "./dist/controls/SwissCheckbox/index.js",
+      "default": "./dist/controls/SwissCheckbox/index.js"
+    },
+    "./SwissRadio": {
+      "types": "./dist/controls/SwissRadio/index.d.ts",
+      "svelte": "./dist/controls/SwissRadio/index.js",
+      "default": "./dist/controls/SwissRadio/index.js"
+    },
+    "./SwissSwitch": {
+      "types": "./dist/controls/SwissSwitch/index.d.ts",
+      "svelte": "./dist/controls/SwissSwitch/index.js",
+      "default": "./dist/controls/SwissSwitch/index.js"
+    },
+    "./SwissBadge": {
+      "types": "./dist/feedback/SwissBadge/index.d.ts",
+      "svelte": "./dist/feedback/SwissBadge/index.js",
+      "default": "./dist/feedback/SwissBadge/index.js"
+    },
+    "./SwissAlert": {
+      "types": "./dist/feedback/SwissAlert/index.d.ts",
+      "svelte": "./dist/feedback/SwissAlert/index.js",
+      "default": "./dist/feedback/SwissAlert/index.js"
+    },
+    "./SwissSpinner": {
+      "types": "./dist/feedback/SwissSpinner/index.d.ts",
+      "svelte": "./dist/feedback/SwissSpinner/index.js",
+      "default": "./dist/feedback/SwissSpinner/index.js"
+    },
+    "./SwissModal": {
+      "types": "./dist/overlay/SwissModal/index.d.ts",
+      "svelte": "./dist/overlay/SwissModal/index.js",
+      "default": "./dist/overlay/SwissModal/index.js"
+    },
+    "./SwissTooltip": {
+      "types": "./dist/overlay/SwissTooltip/index.d.ts",
+      "svelte": "./dist/overlay/SwissTooltip/index.js",
+      "default": "./dist/overlay/SwissTooltip/index.js"
+    },
+    "./SwissDropdown": {
+      "types": "./dist/overlay/SwissDropdown/index.d.ts",
+      "svelte": "./dist/overlay/SwissDropdown/index.js",
+      "default": "./dist/overlay/SwissDropdown/index.js"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "svelte-package",
+    "dev": "svelte-package --watch",
+    "check": "svelte-check --tsconfig ./tsconfig.json",
+    "typecheck": "svelte-check --tsconfig ./tsconfig.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "svelte": ">=5.0.0"
+  },
+  "dependencies": {
+    "@swiss-ui/tokens": "file:../tokens",
+    "@swiss-ui/utils": "file:../utils",
+    "@swiss-ui/icons": "file:../icons"
+  },
+  "devDependencies": {
+    "@sveltejs/package": "^2.0.0",
+    "@sveltejs/vite-plugin-svelte": "^4.0.0",
+    "@testing-library/svelte": "^5.0.0",
+    "@testing-library/jest-dom": "^6.0.0",
+    "jsdom": "^25.0.0",
+    "svelte": "^5.0.0",
+    "svelte-check": "^4.0.0",
+    "typescript": "^5.0.0",
+    "vite": "^5.0.0",
+    "vitest": "^2.0.0"
+  }
+}

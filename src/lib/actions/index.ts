@@ -1,0 +1,6 @@
+export { portal } from './portal.js'
+export { focusTrap } from './focusTrap.js'
+export { clickOutside } from './clickOutside.js'
+export { escapeKey } from './escapeKey.js'
+export { autoPlacement } from './autoPlacement.js'
+export type { Placement, AutoPlacementOptions } from './autoPlacement.js'
